@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.wygladacz"
+    namespace = "com.example.gugul"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.wygladacz"
+        applicationId = "com.example.gugul"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

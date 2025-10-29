@@ -1,4 +1,4 @@
-package com.example.wygladacz
+package com.example.gugul
 
 import org.junit.Test
 
