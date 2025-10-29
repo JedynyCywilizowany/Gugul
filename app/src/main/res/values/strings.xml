@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">Gugul</string>
+    <string name="header" translatable="false">Wpisz adres lub wyszukaj...</string>
+</resources>
