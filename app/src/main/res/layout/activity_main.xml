@@ -46,18 +46,21 @@
             android:id="@+id/prop1"
             android:layout_width="97dp"
             android:layout_height="97dp"
+            android:onClick="probClick"
             tools:srcCompat="@drawable/ikona1" />
 
         <ImageView
             android:id="@+id/prop2"
             android:layout_width="97dp"
             android:layout_height="97dp"
+            android:onClick="probClick"
             app:srcCompat="@drawable/ikona2" />
 
         <ImageView
             android:id="@+id/prop3"
             android:layout_width="97dp"
             android:layout_height="97dp"
+            android:onClick="probClick"
             tools:srcCompat="@drawable/ikona3" />
 
     </LinearLayout>
