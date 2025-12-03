@@ -24,10 +24,22 @@ class MainActivity : AppCompatActivity() {
         for (child in findViewById<LinearLayout>(R.id.props).children)
         {
             child.setOnClickListener(::probClick)
+
+            println(child.id.toString()+" istnieje, "+child.left)
         }
     }
     fun probClick(view: View)
     {
         view.isVisible=false;
+        println(view.id.toString()+" kliknięty")
+    }
+
+    override fun onStop() {
+        super.onStop()
+        for (child in findViewById<LinearLayout>(R.id.props).children)
+        {
+
+            println(child.id.toString()+" stop, "+child.left)
+        }
     }
 }

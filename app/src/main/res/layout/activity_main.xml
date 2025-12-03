@@ -15,8 +15,8 @@
         android:backgroundTint="@color/text_back"
         android:ellipsize="middle"
         android:ems="10"
+        android:hint="@string/header"
         android:inputType="text"
-        android:text="@string/header"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -34,8 +34,9 @@
 
     <LinearLayout
         android:id="@+id/props"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="center"
         android:orientation="horizontal"
         android:textAlignment="center"
         app:layout_constraintBottom_toBottomOf="parent"
