@@ -25,7 +25,7 @@ class MainActivity : AppCompatActivity() {
         {
             child.setOnClickListener(::probClick)
 
-            println(child.id.toString()+" istnieje, "+child.left)
+            println(child.id.toString()+" istnieje, "+child.left+" "+child.bottom)
         }
     }
     fun probClick(view: View)
@@ -39,7 +39,7 @@ class MainActivity : AppCompatActivity() {
         for (child in findViewById<LinearLayout>(R.id.props).children)
         {
 
-            println(child.id.toString()+" stop, "+child.left)
+            println(child.id.toString()+" stop, "+child.left+" "+child.bottom)
         }
     }
 }
